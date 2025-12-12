@@ -1,0 +1,56 @@
+{
+  "Common": {
+    "appName": "Noaf Medical",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "toggleLanguage": "Toggle language",
+    "toggleTheme": "Toggle theme",
+    "light": "Light",
+    "dark": "Dark",
+    "save": "Save",
+    "cancel": "Cancel"
+  },
+  "Nav": {
+    "dashboard": "Dashboard",
+    "patients": "Patients",
+    "appointments": "Appointments",
+    "staff": "Staff",
+    "billing": "Billing",
+    "pharmacy": "Pharmacy",
+    "lab": "Lab",
+    "diagnostics3d": "3D Diagnostics",
+    "reports": "Reports",
+    "messages": "Messages",
+    "settings": "Settings"
+  },
+  "Dashboard": {
+    "title": "Dashboard",
+    "kpiPatients": "Active patients",
+    "kpiAppointments": "Today's appointments",
+    "kpiRevenue": "Revenue (MTD)",
+    "chartTitle": "Trends (placeholder)",
+    "demoCounter": "Persistent demo counter",
+    "increment": "Increment"
+  },
+  "Messages": {
+    "title": "Internal Messages",
+    "inbox": "Inbox",
+    "compose": "Compose",
+    "subject": "Subject",
+    "message": "Message",
+    "send": "Send",
+    "unreadCount": "{count} unread",
+    "empty": "Select a conversation to start"
+  },
+  "Settings": {
+    "title": "Settings",
+    "appearance": "Appearance",
+    "language": "Language",
+    "data": "Data",
+    "resetMockData": "Reset mock data"
+  },
+  "Modules": {
+    "placeholderTitle": "{module} module",
+    "placeholderBody": "This is a stub page for the {module} section."
+  }
+}

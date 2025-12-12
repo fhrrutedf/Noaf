@@ -1,0 +1,56 @@
+{
+  "Common": {
+    "appName": "نواف الطبي",
+    "openMenu": "فتح القائمة",
+    "closeMenu": "إغلاق القائمة",
+    "toggleLanguage": "تبديل اللغة",
+    "toggleTheme": "تبديل النمط",
+    "light": "فاتح",
+    "dark": "داكن",
+    "save": "حفظ",
+    "cancel": "إلغاء"
+  },
+  "Nav": {
+    "dashboard": "لوحة التحكم",
+    "patients": "المرضى",
+    "appointments": "المواعيد",
+    "staff": "الموظفون",
+    "billing": "الفوترة",
+    "pharmacy": "الصيدلية",
+    "lab": "المختبر",
+    "diagnostics3d": "تشخيص ثلاثي الأبعاد",
+    "reports": "التقارير",
+    "messages": "الرسائل",
+    "settings": "الإعدادات"
+  },
+  "Dashboard": {
+    "title": "لوحة التحكم",
+    "kpiPatients": "المرضى النشطون",
+    "kpiAppointments": "مواعيد اليوم",
+    "kpiRevenue": "الإيرادات (منذ بداية الشهر)",
+    "chartTitle": "الاتجاهات (عنصر تجريبي)",
+    "demoCounter": "عداد تجريبي محفوظ",
+    "increment": "زيادة"
+  },
+  "Messages": {
+    "title": "مركز الرسائل الداخلية",
+    "inbox": "الوارد",
+    "compose": "إنشاء",
+    "subject": "الموضوع",
+    "message": "الرسالة",
+    "send": "إرسال",
+    "unreadCount": "{count} غير مقروءة",
+    "empty": "اختر محادثة للبدء"
+  },
+  "Settings": {
+    "title": "الإعدادات",
+    "appearance": "المظهر",
+    "language": "اللغة",
+    "data": "البيانات",
+    "resetMockData": "إعادة ضبط البيانات التجريبية"
+  },
+  "Modules": {
+    "placeholderTitle": "وحدة {module}",
+    "placeholderBody": "هذه صفحة تجريبية لقسم {module}."
+  }
+}
